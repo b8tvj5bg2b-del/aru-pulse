@@ -1,0 +1,14 @@
+{
+  "name": "aru-pulse",
+  "version": "1.0.0",
+  "description": "Lightweight iPhone App open/close usage monitor & Aru wake-bridge server.",
+  "type": "module",
+  "main": "pulse.mjs",
+  "scripts": {
+    "start": "node pulse.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}
