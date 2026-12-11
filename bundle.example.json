@@ -1,0 +1,7 @@
+{
+  "encryptionKey": "YOUR_ENCRYPTION_KEY",
+  "schema": "aru.wake-bridge.sender-bundle.v2",
+  "submitToken": "YOUR_SUBMIT_TOKEN",
+  "submitURL": "https://your-aru-domain/aru/v1/wake-bridge/endpoints/YOUR_ENDPOINT_ID/events",
+  "triggerId": "YOUR_TRIGGER_ID"
+}
